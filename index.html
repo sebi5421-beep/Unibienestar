@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniBienestar — Pitch</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0B0F19;
+            --bg-card: #111827;
+            --accent: #38BDF8;
+            --accent-warm: #FB923C;
+            --accent-success: #34D399;
+            --text: #F1F5F9;
+            --text-muted: #64748B;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-snap-type: y mandatory; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+        section { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 5rem 1.5rem; scroll-snap-align: start; }
+        .inner { max-width: 900px; width: 100%; }
+        .phase-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 2px; color: var(--text-muted); margin-bottom: 0.5rem; }
+        .phase-title { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 900; letter-spacing: -1.5px; line-height: 1.05; }
+        .duration { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; color: var(--text-muted); margin-top: 0.5rem; }
+        .big-number { font-family: 'JetBrains Mono', monospace; font-size: clamp(3.5rem, 10vw, 6rem); font-weight: 700; line-height: 1; }
+        .big-label { font-size: 0.9rem; color: var(--text-muted); margin-top: 0.3rem; }
+        .card { background: var(--bg-card); border-radius: 16px; padding: 2rem; margin-top: 1.5rem; }
+        .card h3 { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.5rem; }
+        .card p { color: var(--text-muted); font-size: 0.95rem; }
+        .cta { display: inline-flex; align-items: center; gap: 0.5rem; background: linear-gradient(135deg, var(--accent), #818CF8); color: #fff; padding: 0.9rem 1.8rem; border-radius: 10px; font-weight: 600; font-size: 0.9rem; text-decoration: none; margin-top: 1.5rem; }
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.2rem; margin-top: 2rem; }
+        .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; margin-top: 1.5rem; }
+        .stat-box { text-align: center; }
+        .highlight { color: var(--accent); }
+        .highlight-warm { color: var(--accent-warm); }
+        .highlight-success { color: var(--accent-success); }
+        .arrow { color: var(--accent-success); font-weight: 700; margin-right: 0.4rem; }
+        ul { list-style: none; margin-top: 0.8rem; }
+        ul li { padding: 0.3rem 0; color: var(--text-muted); font-size: 0.9rem; }
+        footer { text-align: center; padding: 2rem; color: var(--text-muted); font-size: 0.75rem; }
+        .scroll-hint { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); color: var(--text-muted); font-size: 0.7rem; animation: bounce 2s infinite; }
+        @keyframes bounce { 40% { transform: translateX(-50%) translateY(-6px); } 60% { transform: translateX(-50%) translateY(-3px); } }
+        @media (max-width: 600px) { .grid-3, .grid-2 { grid-template-columns: 1fr; } }
+    </style>
+<base target="_blank">
+</head>
+<body>
+
+<!-- ═══════ HOOK ═══════ -->
+<section>
+    <div class="inner" style="text-align:center;">
+        <div class="phase-tag">Pitch · 3 minutos</div>
+        <h1 class="phase-title" style="background: linear-gradient(135deg, #fff 30%, var(--accent) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">UniBienestar</h1>
+        <p style="color: var(--text-muted); font-size: 1.1rem; margin-top: 0.5rem;">Apoyo entre pares y profesional a un clic de distancia</p>
+        <div class="duration">~18 segundos · 10%</div>
+
+        <div class="grid-3" style="margin-top: 3rem;">
+            <div class="stat-box">
+                <div class="big-number highlight-warm">76%</div>
+                <div class="big-label">ansiedad en estudiantes</div>
+            </div>
+            <div class="stat-box">
+                <div class="big-number highlight-warm">65%</div>
+                <div class="big-label">síntomas de depresión</div>
+            </div>
+            <div class="stat-box">
+                <div class="big-number highlight">20-40%</div>
+                <div class="big-label">busca ayuda activamente</div>
+            </div>
+        </div>
+
+        <p style="margin-top: 2.5rem; font-size: 1.05rem; color: var(--text-muted);">
+            <em>"¿Qué pasa cuando el 80% de los estudiantes que necesitan ayuda mental nunca la piden?"</em>
+        </p>
+        <div class="scroll-hint">↓ Desplaza</div>
+    </div>
+</section>
+
+<!-- ═══════ INTERÉS ═══════ -->
+<section>
+    <div class="inner">
+        <div class="phase-tag">Fase 1 · El Problema</div>
+        <h2 class="phase-title highlight">El estigma mata el rendimiento</h2>
+        <div class="duration">~36 segundos · 20%</div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h3>El dolor real</h3>
+                <p>Ansiedad abrumadora + aislamiento social + miedo al juicio = estudiantes paralizados. La vergüenza por buscar ayuda profesional agrava la crisis.</p>
+            </div>
+            <div class="card">
+                <h3>El impacto</h3>
+                <p>Bajo rendimiento académico, deserción universitaria y crisis emocionales no atendidas. Los servicios tradicionales no alcanzan a quienes más lo necesitan.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ DESEO ═══════ -->
+<section>
+    <div class="inner">
+        <div class="phase-tag">Fase 2 · La Solución</div>
+        <h2 class="phase-title" style="color: #818CF8;">Asistencia inmediata 24/7 sin estigma</h2>
+        <div class="duration">~63 segundos · 35%</div>
+
+        <div class="card">
+            <h3>Peer Coach + Teleterapia profesional</h3>
+            <p>Conexión instantánea según la necesidad detectada. Supera las barreras del estigma y las largas esperas de la consejería tradicional.</p>
+            <ul>
+                <li><span class="arrow">→</span> Apoyo entre pares validado</li>
+                <li><span class="arrow">→</span> Teleterapia digital 24/7</li>
+                <li><span class="arrow">→</span> Matching inteligente en &lt;60s</li>
+                <li><span class="arrow">→</span> Integración con protocolos institucionales (moat defensible)</li>
+            </ul>
+        </div>
+
+        <div class="grid-3" style="margin-top: 1.2rem;">
+            <div class="card" style="text-align:center; padding:1.5rem;">
+                <div class="big-number highlight">TAM</div>
+                <div class="big-label">Población estudiantil global</div>
+            </div>
+            <div class="card" style="text-align:center; padding:1.5rem;">
+                <div class="big-number highlight-warm">SAM</div>
+                <div class="big-label">~70% con ansiedad/depresión</div>
+            </div>
+            <div class="card" style="text-align:center; padding:1.5rem;">
+                <div class="big-number highlight-success">SOM</div>
+                <div class="big-label">20-40% busca tratamiento</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ ACCIÓN ═══════ -->
+<section>
+    <div class="inner">
+        <div class="phase-tag">Fase 3 · Cómo Funciona</div>
+        <h2 class="phase-title highlight-success">Demo · Roadmap · Tecnología</h2>
+        <div class="duration">~36 segundos · 20%</div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h3>Portal interactivo</h3>
+                <p>Cuestionario de triaje → conexión instantánea con Peer Coach o terapeuta. Tiempo de respuesta: menos de 60 segundos.</p>
+            </div>
+            <div class="card">
+                <h3>Roadmap</h3>
+                <ul>
+                    <li><span class="arrow">→</span> Q3: Lanzamiento piloto</li>
+                    <li><span class="arrow">→</span> Q4: Expansión a 10+ instituciones</li>
+                    <li><span class="arrow">→</span> 2027: Co-diseño con estudiantes</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════ CIERRE ═══════ -->
+<section>
+    <div class="inner" style="text-align:center;">
+        <div class="phase-tag">Fase 4 · Cierre</div>
+        <h2 class="phase-title highlight-warm">Ningún estudiante solo</h2>
+        <div class="duration">~27 segundos · 15%</div>
+
+        <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 600px; margin: 1.5rem auto 0;">
+            Transformamos la salud mental universitaria de un servicio reactivo y estigmatizado en una red de apoyo proactiva, accesible y sin juicios.
+        </p>
+
+        <div style="margin-top: 2.5rem;">
+            <a href="mailto:sebi5421@gmail.com" class="cta">Contactar a Jose Sebastian</a>
+        </div>
+
+        <p style="margin-top: 2rem; color: var(--text-muted); font-size: 0.8rem;">
+            Jose Sebastian Jimenez Vera · sebi5421@gmail.com · unibienestar-digital.edu
+        </p>
+    </div>
+</section>
+
+<footer>
+    UniBienestar · Pitch AIDA+Close · 23 junio 2026
+</footer>
+
+</body>
+</html>
